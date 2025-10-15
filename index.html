@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Mugambira Kenny </h1>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="main-nav" class="main-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div>
+        <h2>Full‑Stack Developer</h2>
+        <p> Dreaming to Building web apps with clean, maintainable code. JavaScript, HTML, CSS, Also a graphic designer and UI/UIX .</p>
+        <a href="#projects" class="btn">See projects</a>
+      </div>
+      <img src="Director k.jpg" alt="Portfolio preview" />
+    </section>
+
+    <section id="about" class="container about">
+      <h3>About</h3>
+      <p>👋 Hi, I’m Director K or kenny 
+        <br>👀 I’m interested in java script-fullstack<br>
+        🌱 I’m currently learning reactjs,nodejs
+        <br>💞️ I’m looking to collaborate on fun project,ecommerce websites<br>
+        📫 How to reach me @yrnmug.k@gmail.com
+        <br>😄 Pronouns:he/him<br>
+        ⚡ Fun fact: the term "bug" to describe a software issue originated from an actual insect!.</p>
+    </section>
+
+    <section id="projects" class="container projects-section">
+      <div class="projects-header">
+        <h3>Projects</h3>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="js">JavaScript</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="projects-grid">
+        <article class="project-card" data-type="web">
+          <img src="Asset 1.png" alt="" />
+          <div class="project-body">
+            <h4>Graphic desiging</h4>
+            <p>Its targeted to do more about Graphic desiging using Adobe illustrator.</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="js">
+          <img src="director2.png" alt="" />
+          <div class="project-body">
+            <h4>Directed by Mugambira</h4>
+            <p>Going deep on capturing your moments and desiging UI/UIX .</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-type="web">
+          <img src="download (4).jpg    " alt="" />
+          <div class="project-body">
+            <h4>Project 18</h4>
+            <p>This project will be a gate for young designers to Full‑Stack and UI/UIX desiging.</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h3>Skills</h3>
+      <ul class="skill-list">
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>UI/UIX</li>
+        <li>Graphic designer</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Contact</h3>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p id="form-msg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Mugambira, Start Dreaming your dreams, Clock it!!!!!</small>
+    </div>
+  </footer>
+
+  <script src="funct.js"></script>
+</body>
+</html>
